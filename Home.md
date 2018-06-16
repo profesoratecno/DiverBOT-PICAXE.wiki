@@ -23,4 +23,4 @@ El diseño lo hemos realizado con FreeCAD gracias a las enseñanzas de maestro [
 | 8 | [Infrarojo]() |
 | 9 | [Coche seguidor línea]() |
 |10 | [Bluetooth]() |
-|10 | [Coche mando a distancia]() |
+|11 | [Coche mando a distancia]() |
