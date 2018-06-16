@@ -19,9 +19,10 @@ El diseño lo hemos realizado con FreeCAD gracias a las enseñanzas de maestro [
 | 02.02 | [+ LEDs. BUCLES]() |
 | 02.03 | [PUSH. CONDICIONALES]() |
 | 02.04 | [POTENCIÓMETRO. VARIABLES]() |
+| 02.04 | [TALLER 1 AVANZADO]() |
 | 02.05 | [LDR. CONDICIONALES Y VARIABLES]()  |
-|02.05.01 | [Coche seguidor luz]()  |
-| 8 | [Infrarojo]() |
-| 9 | [Coche seguidor línea]() |
+|02.05.01 | [TALLER COCHE SEGUIDOR LUZ]()  |
+| 02.06 | [INFRAROJO. FUNCIONES. Coche seguidor línea]() |
+| 02.06.01 | [TALLER COCHE SEGUIDOR LÍNEA]() |
 |10 | [Bluetooth]() |
 |11 | [Coche mando a distancia]() |
