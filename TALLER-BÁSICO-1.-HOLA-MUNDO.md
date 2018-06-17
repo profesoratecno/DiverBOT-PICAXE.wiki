@@ -8,6 +8,7 @@ En Informática es usual llamar **Hola mundo** al primer programa que se escribe
 1 LED rojo.  
 1 resistencia 220 ohmios.
 2 cables macho-macho (rojo y azul).
+![](https://github.com/profesoratecno/DiverBOT-PICAXE/blob/master/TB1_HOLA%20MUNDO/TB1-HM-Circuito_BASE.jpg)
 
 ## NUESTRO PRIMER PROGRAMA
 Pasos para escribir este programa:
