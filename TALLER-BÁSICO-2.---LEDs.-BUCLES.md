@@ -12,7 +12,5 @@ En este ejercicio vamos a utilizar 4 LEDs.
 
 * Encender y apagar 4 veces LEDs verdes.
 * Encender y apagar 6 veces LEDs amarillo.
-* Esperar 1000 ms.
-
 
 ![](https://github.com/profesoratecno/DiverBOT-PICAXE/blob/master/TB2_MAS_LEDS/TB2%2BLEDsCodigo.jpg)
