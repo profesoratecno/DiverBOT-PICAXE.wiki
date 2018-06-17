@@ -6,7 +6,7 @@
 
 #  TALLERES BÁSICOS
 
-2. [HOLA-MUNDO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/TALLER-B%C3%81SICO-1.-HOLA-MUNDO)
+TALLER BÁSICO 1. [HOLA-MUNDO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/TALLER-B%C3%81SICO-1.-HOLA-MUNDO)
 
 4. []()
 
