@@ -17,6 +17,7 @@ Pasos para escribir este programa:
 * Esperar 1000 ms
 * Apagar el LED rojo.
 * Esperar 1000 ms.
+
 Todo lo anterior se debe repetir indefinidamente, para ello siempre empezamos nuestros programas implementando el bucle **por siempre**.
 
 ![](https://github.com/profesoratecno/DiverBOT-PICAXE/blob/master/TB1_HOLA%20MUNDO/TB1-HM-Codigo.jpg)
