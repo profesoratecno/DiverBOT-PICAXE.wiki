@@ -1,6 +1,6 @@
 [Inicio](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki)
 
-0. [MATERIALES](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/0.-MATERIALES)
+0. [MATERIALES en obras](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/0.-MATERIALES---en-obras)
 
 1. [INTRO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/1.-INTRO)
 
