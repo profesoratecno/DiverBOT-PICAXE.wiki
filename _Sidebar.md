@@ -4,9 +4,9 @@
 
 1. [INTRO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/01.-INTRO)
 
-# 2. TALLERES BÁSICOS
+#  TALLERES BÁSICOS
 
-2.1. [HOLA-MUNDO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/02.01.-HOLA-MUNDO)
+2. [HOLA-MUNDO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/02.01.-HOLA-MUNDO)
 
 4. []()
 
