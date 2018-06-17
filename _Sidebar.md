@@ -1,8 +1,8 @@
 [Inicio](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki)
 
-0. [MATERIALES](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/00.-MATERIALES)
+0. [MATERIALES](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/0.-MATERIALES)
 
-1. [INTRO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/01.-INTRO)
+1. [INTRO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/1.-INTRO)
 
 #  TALLERES BÁSICOS
 
