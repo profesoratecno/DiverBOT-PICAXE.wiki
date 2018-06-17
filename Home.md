@@ -1,5 +1,5 @@
 # DiverBOT
-Coche robótico y centro de entrenamiento electrónica 4ºESO.
+Coche robótico y centro de entrenamiento de electrónica para 4ºESO.
 Hemos diseñado un coche robótico que nos va a servir para comenzar a aprender los fundamentos básicos de la electrónica analógica y nos va a introducir en el mundo de las placas de control con PICAXE. Estos talleres están pensados para su uso en el **Taller de Tecnología**.
 
 ![](https://github.com/profesoratecno/DiverBOT-PICAXE/blob/master/DiverBOTfoto.png)
