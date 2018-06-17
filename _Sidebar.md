@@ -2,7 +2,7 @@
 
 0. [MATERIALES en obras](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/0.-MATERIALES---en-obras)
 
-1. [INTRO en obras](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/1.-INTRO--en-obras)
+1. [INTRO en obras](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/1.-INTRO-en-obras)
 
 #  TALLERES BÁSICOS
 
