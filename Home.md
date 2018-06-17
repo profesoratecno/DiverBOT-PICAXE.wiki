@@ -12,12 +12,12 @@ El diseño lo hemos realizado con FreeCAD gracias a las enseñanzas de maestro [
 
 | Taller | Nombre  |
 |-------|---------|
-| 00. | [MATERIALES](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/00.-MATERIALES)    |
-| 01. | [Intro](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/01.-INTRO)    |
-| **TALLERES BÁSICOS**  |
-| 02.01 | [HOLA MUNDO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/02.01.-HOLA-MUNDO)  |
-| 02.02 | [+ LEDs. BUCLES]() |
-| 02.03 | [PUSH. CONDICIONALES]() |
+|  0. | [MATERIALES](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/00.-MATERIALES)    |
+|  1. | [Intro](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/01.-INTRO)    |
+|| **TALLERES BÁSICOS**  |
+|  2. | [HOLA MUNDO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/02.01.-HOLA-MUNDO)  |
+|  3. | [+ LEDs. BUCLES]() |
+|  4. | [PUSH. CONDICIONALES]() |
 | 02.04 | [POTENCIÓMETRO. VARIABLES]() |
 | 02.04 | [TALLER 1 AVANZADO]() |
 | 02.05 | [LDR. CONDICIONALES Y VARIABLES]()  |
