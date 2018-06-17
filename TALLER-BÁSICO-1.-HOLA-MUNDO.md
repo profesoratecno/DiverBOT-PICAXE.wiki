@@ -9,5 +9,14 @@ En Informática es usual llamar **Hola mundo** al primer programa que se escribe
 1 resistencia 220 ohmios.
 2 cables macho-macho (rojo y azul).
 
+## NUESTRO PRIMER PROGRAMA
+Pasos para escribir este programa:
+
+* Encender el LED rojo (que está conectado a la salida B.0).
+* Esperar 1000 ms
+* Apagar el LED rojo.
+* Esperar 1000 ms.
+Todo lo anterior se debe repetir indefinidamente, para ello siempre empezamos nuestros programas implementando el bucle **por siempre**.
+
 
 
