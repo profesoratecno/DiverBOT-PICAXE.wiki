@@ -14,7 +14,7 @@ El diseño lo hemos realizado con FreeCAD gracias a las enseñanzas de maestro [
 |-------|---------|
 | 00. | [MATERIALES](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/00.-MATERIALES)    |
 | 01. | [Intro](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/01.-INTRO)    |
-| 02. | [TALLERES BÁSICOS](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/02.-TALLERES-B%C3%81SICOS)  |
+| **TALLERES BÁSICOS**  |
 | 02.01 | [HOLA MUNDO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/02.01.-HOLA-MUNDO)  |
 | 02.02 | [+ LEDs. BUCLES]() |
 | 02.03 | [PUSH. CONDICIONALES]() |
