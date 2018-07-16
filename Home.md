@@ -4,7 +4,7 @@ Hemos diseñado un coche robótico que nos va a servir para comenzar a aprender 
 
 ![](https://github.com/profesoratecno/DiverBOT-PICAXE/blob/master/DiverBOTfoto.png)
 
-El diseño lo hemos realizado con FreeCAD gracias a las enseñanzas de maestro [@obijuan_cube](https://twitter.com/Obijuan_cube).
+El diseño lo hemos realizado con FreeCAD gracias a las enseñanzas de maestro [@obijuan_cube](https://twitter.com/Obijuan_cube). Se encuentran los archivos en la carpeta [Piezas3D](https://github.com/profesoratecno/DiverBOT-PICAXE/tree/master/Piezas3D), tanto los archivos fuente en FreeCAD, como los .stl.
 
 ![](https://github.com/profesoratecno/DiverBOT-PICAXE/blob/master/Despiece-DiverBot-PICAXE.png)
 
