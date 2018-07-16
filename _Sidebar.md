@@ -4,6 +4,8 @@
 
 1. [INTRO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/1.-INTRO)
 
+2. [SISTEMA DE CONTROL](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/2.-SISTEMA-DE-CONTROL.)
+
 #  TALLERES BÁSICOS
 
 TALLER BÁSICO 1. [HOLA-MUNDO](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/TALLER-B%C3%81SICO-1.-HOLA-MUNDO)
