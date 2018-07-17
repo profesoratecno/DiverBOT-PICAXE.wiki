@@ -10,7 +10,7 @@ Vamos a aprender qué es un **bucle** en un programa informático. En los lengua
 ![](https://github.com/profesoratecno/DiverBOT-PICAXE/blob/master/TB2_MAS_LEDS/TB2%2BLEDsCircuitoBase.jpg)
 
 ## ¡Vamos a programar!
-###Conceptos teóricos básicos###
+### Conceptos teóricos básicos
 
 * Encender y apagar 4 veces LEDs verdes.
 * Encender y apagar 6 veces LEDs amarillo.
