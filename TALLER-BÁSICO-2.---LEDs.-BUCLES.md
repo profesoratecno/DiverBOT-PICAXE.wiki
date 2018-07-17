@@ -1,4 +1,4 @@
-Vamos a aprender qué es un *bucle* en un programa informático. En los lenguajes de programación visuales o realizados con bloques de colores, normalmente los bucles vienen representados en forma de U tumbada. De tal forma que todas las ordenes que están dentro de esa U se repetirán o un número de veces o por siempre, dependiendo del número de veces que se indica que se debe ejecutar ese bucle. 
+Vamos a aprender qué es un **bucle** en un programa informático. En los lenguajes de programación visuales o realizados con bloques de colores, normalmente los bucles vienen representados en forma de U tumbada. De tal forma que todas las ordenes que están dentro de esa U se repetirán o un número de veces o por siempre, dependiendo del número de veces que se indica que se debe ejecutar ese bucle. 
 
 ## Montaje circuito
 **Material necesario:**
