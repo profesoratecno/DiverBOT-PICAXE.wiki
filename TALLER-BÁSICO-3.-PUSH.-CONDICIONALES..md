@@ -18,4 +18,4 @@ En este taller veremos el concepto de condicional en informática. El tipo de bl
 * Al soltar el botón encender LED amarillo y apagar LED verde.
 
 
-![](https://github.com/profesoratecno/DiverBOT-PICAXE/blob/master/TB3_PUSH_Y_CONDICIONALES/TB3-PUSH-Codigo.jpg)
+![](DiverBOT-PICAXE / TB3_PUSH_Y_CONDICIONALES /TB3-PUSH-Codigo.jpg)
