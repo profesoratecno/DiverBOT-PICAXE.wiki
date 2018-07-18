@@ -1,4 +1,4 @@
-En este ejercicio vamos a utilizar un potencómetro. 
+En este ejercicio vamos a introducir un nuevo concepto informático: **variable**.
 ## Montaje circuito
 **Material necesario:**
 
