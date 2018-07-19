@@ -26,3 +26,5 @@ El diseño lo hemos realizado con FreeCAD gracias a las enseñanzas de maestro [
 | TALLER AVANZADO 2.  | [TALLER COCHE SEGUIDOR LUZ]()  |
 | TALLER AVANZADO 3.  | [INFRARROJO. FUNCIONES. TALLER COCHE SEGUIDOR LÍNEA]() |
 | TALLER AVANZADO 4.  | [BLUETOOTH. COMUNICACIONES SERIE. TALLER COCHE MANDO MÓVIL]() |
+
+La intención de esta wiki es servir de guía en nuestras clase de 3º o 4º de ESO del IES el Majuelo y además como son abiertas dejarlas publicadas por si algún otr@ profesor/@ quiere utilizarlas o retocarlas para sus clase, ...
