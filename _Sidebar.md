@@ -6,7 +6,7 @@
 
 2. [SISTEMA DE CONTROL](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/2.-SISTEMA-DE-CONTROL.)
 
-3. [PLACAS PROTOBOARD](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/3.-PROTOBOARD)
+3. [PLACAS PROTOBOARD](https://github.com/profesoratecno/DiverBOT-PICAXE/wiki/3.-PLACAS-PROTOBOARD)
 
 #  TALLERES BÁSICOS
 
